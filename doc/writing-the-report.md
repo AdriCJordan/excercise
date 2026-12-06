@@ -130,7 +130,8 @@ have the same three parts:
 - **What I did.** What you did with the concept, in the exercises and in Assignment 2, with evidence. Choose the one
   or two examples that say the most, rather than all of them.
 - **An open question.** A question about the concept that the textbook does not settle, and that your work gave you
-  reason to think about. Choose one of the questions below, or ask your own.
+  reason to think about: what in your work raised it, and why it is not obvious, what speaks for each answer. Leave
+  your own answer to the next part. Choose one of the questions below, or ask your own.
 - **What I think now.** Your position on the question, argued from your evidence, with a source from the course (a
   recorded theme, a slide deck, an article in `doc/`).
 
