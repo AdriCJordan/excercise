@@ -134,6 +134,8 @@ have the same three parts:
 - **What I think now.** Your position on the question, argued from your evidence, with a source from the course (a
   recorded theme, a slide deck, an article in `doc/`).
 
+Keep the three subheadings: they are what the grading looks for.
+
 Questions to start from:
 
 | Chapter | Open questions |
