@@ -197,7 +197,9 @@ def game():
 
 
 def test_hold_at_20_rolls_when_the_turn_total_is_0(game):
-    assert HoldAt(20).wants_to_roll(game)
+    strategy = HoldAt(20)
+
+    assert strategy.wants_to_roll(game)
 ```
 
 Add an item to the list when you think of a case it does not have. Then run the test:
@@ -244,7 +246,9 @@ Mark the test as expected to fail:
 ```python
 @pytest.mark.xfail(strict=True, reason="HoldAt does not decide yet")
 def test_hold_at_20_rolls_when_the_turn_total_is_0(game):
-    assert HoldAt(20).wants_to_roll(game)
+    strategy = HoldAt(20)
+
+    assert strategy.wants_to_roll(game)
 ```
 
 Run it again, with the same command: the test is `XFAIL`, and the run is green. Commit the red step, the test and the
