@@ -129,15 +129,21 @@ things:
 - `play_turn(game, strategy)`, a function that plays the current player's turn: it rolls as long as the strategy
   wants to, and then holds.
 
-When you are done, they can be used like this:
+When you are done, two computer players, each with a strategy of its own, can play a whole game:
 
 ```python
 from pig.computer import HoldAt, play_turn
 from pig.game import PigGame
 
 game = PigGame(["Ada", "Bo"])
-play_turn(game, HoldAt(20))  # Ada's turn, played by the computer
+players = {"Ada": HoldAt(20), "Bo": HoldAt(25)}
+
+while not game.is_over():
+    play_turn(game, players[game.player])
 ```
+
+`play_turn` plays the turn of the current player, Ada first, then Bo, with that player's strategy deciding when to
+hold.
 
 ### The test list
 
